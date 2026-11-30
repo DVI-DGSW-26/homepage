@@ -118,7 +118,7 @@ export const en: Messages = {
             { label: 'Approve', body: 'Once a manager approves, the inspection report is issued immediately.' },
             { label: 'Reject', body: 'A rejected inspection goes back to the operator with the reason, to be measured again.' }
           ] },
-        { name: 'Inspection reports', gain: 'No more writing reports by hand',
+        { name: 'Inspection reports', gain: 'No need to prepare reports separately',
           body: 'Once approval is complete, the inspection report is generated automatically as a PDF.',
           before: 'Certificates had to be written by hand, stamped, scanned and then sent.',
           intro: 'A three-page report bearing e-approval stamps is issued without any paper. Recipients can scan the QR code to confirm it is the original.',
