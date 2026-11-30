@@ -97,7 +97,7 @@ export const en: Messages = {
       beforeHead: 'Before',
       focus: ['Auto-filled by OCR', 'Self vs. patrol inspection photos'],
       items: [
-        { name: 'OCR auto-entry', gain: 'Nothing to write down, everything on record',
+        { name: 'OCR auto-entry', gain: 'Just snap a photo, and the value is in',
           body: 'Photograph the gauge display with your phone, and the value is entered automatically with an instant pass/fail result.',
           before: 'Readings were taken by eye, written on paper and then retyped into a PC, leaving room for errors and omissions.',
           intro: 'Photograph the display of a digital (LCD) gauge and select the reading, and the number goes straight into the check sheet. The photo stays with the value, all the way through approval and into the report.',
@@ -118,7 +118,7 @@ export const en: Messages = {
             { label: 'Approve', body: 'Once a manager approves, the inspection report is issued immediately.' },
             { label: 'Reject', body: 'A rejected inspection goes back to the operator with the reason, to be measured again.' }
           ] },
-        { name: 'Inspection reports', gain: 'Send certificates with no stamping or scanning',
+        { name: 'Inspection reports', gain: 'No more writing reports by hand',
           body: 'Once approval is complete, the inspection report is generated automatically as a PDF.',
           before: 'Certificates had to be written by hand, stamped, scanned and then sent.',
           intro: 'A three-page report bearing e-approval stamps is issued without any paper. Recipients can scan the QR code to confirm it is the original.',
