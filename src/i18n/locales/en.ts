@@ -108,7 +108,7 @@ export const en: Messages = {
             { label: 'Correct on the spot', body: 'If a value is misread, you can correct it before saving.' },
             { label: 'Supported gauges', body: 'Designed for gauges with a digital (LCD) display.' }
           ] },
-        { name: 'Photo-verified approval', gain: 'Every value backed by photo proof',
+        { name: 'Photo-verified approval', gain: 'Only values you can trust get approved',
           body: 'Approve after comparing the operator’s self-inspection with the quality inspector’s patrol inspection side by side, photos included.',
           before: 'There was no way to confirm that a recorded number had actually been measured.',
           intro: 'For each item, the self-inspection and patrol inspection values appear on one screen with the photos both people took. If a photo and its value do not match, it is caught at approval.',
